@@ -1,1 +1,1 @@
-#minha API minimal usando boilerplate
+#minha API minimal usando boilerplate com fastify
